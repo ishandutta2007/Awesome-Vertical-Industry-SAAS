@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="100%" height="300">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="50%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+    <linearGradient id="titleBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0f172a" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#1e293b" stop-opacity="0.88"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="300" rx="16" fill="url(#bgGrad)"/>
+
+  <!-- Subtle Grid -->
+  <g stroke="#334155" stroke-width="0.6" opacity="0.35">
+    <line x1="0" y1="60" x2="1200" y2="60"/>
+    <line x1="0" y1="120" x2="1200" y2="120"/>
+    <line x1="0" y1="180" x2="1200" y2="180"/>
+    <line x1="0" y1="240" x2="1200" y2="240"/>
+    <line x1="200" y1="0" x2="200" y2="300"/>
+    <line x1="400" y1="0" x2="400" y2="300"/>
+    <line x1="600" y1="0" x2="600" y2="300"/>
+    <line x1="800" y1="0" x2="800" y2="300"/>
+    <line x1="1000" y1="0" x2="1000" y2="300"/>
+  </g>
+
+  <!-- Animated Background Flow Lines -->
+  <g fill="none" stroke="url(#accentGrad)" stroke-width="2" opacity="0.45">
+    <path d="M 40 250 Q 300 180 600 240 T 1160 220" stroke-dasharray="10 8">
+      <animate attributeName="stroke-dashoffset" from="0" to="-36" dur="3s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 60 50 Q 360 90 700 45 T 1140 70" stroke-dasharray="8 6">
+      <animate attributeName="stroke-dashoffset" from="0" to="28" dur="4s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <!-- Animated Floating Industry Pills (Background Layer) -->
+  <g font-family="Segoe UI, system-ui, sans-serif" font-size="12" font-weight="600">
+    <g opacity="0.75">
+      <rect x="60" y="34" width="130" height="28" rx="14" fill="#1e293b" stroke="#38bdf8" stroke-width="1"/>
+      <text x="125" y="52" fill="#38bdf8" text-anchor="middle">Life Sciences</text>
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-6; 0,0" dur="4.2s" repeatCount="indefinite"/>
+    </g>
+    <g opacity="0.75">
+      <rect x="990" y="34" width="140" height="28" rx="14" fill="#1e293b" stroke="#818cf8" stroke-width="1"/>
+      <text x="1060" y="52" fill="#818cf8" text-anchor="middle">Construction</text>
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,6; 0,0" dur="3.8s" repeatCount="indefinite"/>
+    </g>
+    <g opacity="0.75">
+      <rect x="80" y="236" width="135" height="28" rx="14" fill="#1e293b" stroke="#c084fc" stroke-width="1"/>
+      <text x="147" y="254" fill="#c084fc" text-anchor="middle">Field Service</text>
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,5; 0,0" dur="4.6s" repeatCount="indefinite"/>
+    </g>
+    <g opacity="0.75">
+      <rect x="975" y="236" width="150" height="28" rx="14" fill="#1e293b" stroke="#34d399" stroke-width="1"/>
+      <text x="1050" y="254" fill="#34d399" text-anchor="middle">FinTech &amp; InsurTech</text>
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-5; 0,0" dur="4.0s" repeatCount="indefinite"/>
+    </g>
+  </g>
+
+  <!-- Foreground Title & Subtitle Card (Always on top, never hidden) -->
+  <rect x="190" y="72" width="820" height="156" rx="14" fill="url(#titleBg)" stroke="url(#accentGrad)" stroke-width="1.5"/>
+
+  <text x="600" y="132" font-family="Segoe UI, system-ui, -apple-system, sans-serif" font-size="38" font-weight="800" fill="#f8fafc" text-anchor="middle" letter-spacing="0.5">
+    Awesome Vertical Industry SaaS
+  </text>
+  <text x="600" y="170" font-family="Segoe UI, system-ui, -apple-system, sans-serif" font-size="17" font-weight="400" fill="#cbd5e1" text-anchor="middle">
+    Curated SaaS Platforms &amp; Open-Source Alternatives for Industry-Specific Workflows
+  </text>
+  <rect x="460" y="192" width="280" height="4" rx="2" fill="url(#accentGrad)"/>
+</svg>
