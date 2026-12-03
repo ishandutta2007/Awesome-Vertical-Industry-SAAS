@@ -71,34 +71,34 @@ The global Vertical SaaS market is estimated at **$143 billion to $164 billion i
 
 ## 🔓 Open-Source GitHub Projects
 
-- **[Cal.com](https://github.com/calcom/cal.com)** [![GitHub stars](https://img.shields.io/github/stars/calcom/cal.com?style=social&color=white)](https://github.com/calcom/cal.com/stargazers)  
+- **[Cal.com](https://github.com/calcom/cal.com)** [![GitHub_Stars](https://img.shields.io/github/stars/calcom/cal.com?style=social&color=white)](https://github.com/calcom/cal.com/stargazers)  
   Open-source scheduling infrastructure widely used across healthcare, legal, fitness, and field-service verticals for booking, team routing, and workflow automation.
 
-- **[Property Management (HeyPuter/everything)](https://github.com/HeyPuter/everything/tree/main/src/property-management)** [![GitHub stars](https://img.shields.io/github/stars/HeyPuter/everything?style=social&color=white)](https://github.com/HeyPuter/everything/stargazers)  
+- **[Property Management (HeyPuter/everything)](https://github.com/HeyPuter/everything/tree/main/src/property-management)** [![GitHub_Stars](https://img.shields.io/github/stars/HeyPuter/everything?style=social&color=white)](https://github.com/HeyPuter/everything/stargazers)  
   Free, open-source property management app for landlords and managers (vanilla JS + Puter.js backend, no server). Covers properties/units, leases, rent roll, double-entry accounting, maintenance work orders, and reporting. **Early alpha**—positioned as an AppFolio/Buildium alternative.
 
-- **[OpenEMR](https://github.com/openemr/openemr)** [![GitHub stars](https://img.shields.io/github/stars/openemr/openemr?style=social&color=white)](https://github.com/openemr/openemr/stargazers)  
+- **[OpenEMR](https://github.com/openemr/openemr)** [![GitHub_Stars](https://img.shields.io/github/stars/openemr/openemr?style=social&color=white)](https://github.com/openemr/openemr/stargazers)  
   ONC-certified open-source electronic health records (EHR) and medical practice management platform with scheduling, e-prescribing, billing, and patient portals.
 
-- **[TastyIgniter](https://github.com/tastyigniter/TastyIgniter)** [![GitHub stars](https://img.shields.io/github/stars/tastyigniter/TastyIgniter?style=social&color=white)](https://github.com/tastyigniter/TastyIgniter/stargazers)  
+- **[TastyIgniter](https://github.com/tastyigniter/TastyIgniter)** [![GitHub_Stars](https://img.shields.io/github/stars/tastyigniter/TastyIgniter?style=social&color=white)](https://github.com/tastyigniter/TastyIgniter/stargazers)  
   Open-source restaurant online ordering, table reservation, and management platform built on Laravel; a self-hosted alternative to Toast/OpenTable workflows.
 
-- **[Medplum](https://github.com/medplum/medplum)** [![GitHub stars](https://img.shields.io/github/stars/medplum/medplum?style=social&color=white)](https://github.com/medplum/medplum/stargazers)  
+- **[Medplum](https://github.com/medplum/medplum)** [![GitHub_Stars](https://img.shields.io/github/stars/medplum/medplum?style=social&color=white)](https://github.com/medplum/medplum/stargazers)  
   Open-source healthcare developer platform (FHIR-native) for building custom EHRs, clinical workflows, and life sciences applications.
 
-- **[OpenConstructionERP](https://github.com/datadrivenconstruction/openconstructionerp)** [![GitHub stars](https://img.shields.io/github/stars/datadrivenconstruction/openconstructionerp?style=social&color=white)](https://github.com/datadrivenconstruction/openconstructionerp/stargazers)  
+- **[OpenConstructionERP](https://github.com/datadrivenconstruction/openconstructionerp)** [![GitHub_Stars](https://img.shields.io/github/stars/datadrivenconstruction/openconstructionerp?style=social&color=white)](https://github.com/datadrivenconstruction/openconstructionerp/stargazers)  
   Modular, AGPL-3.0 construction project management platform with AI-powered estimating (7 LLM providers), CAD/BIM takeoff (RVT, IFC, DWG, DGN), 4D scheduling, BOQ management with 120K+ cost items, and site operations. FastAPI + PostgreSQL.
 
-- **[Openkoda](https://github.com/openkoda/openkoda)** [![GitHub stars](https://img.shields.io/github/stars/openkoda/openkoda?style=social&color=white)](https://github.com/openkoda/openkoda/stargazers)  
+- **[Openkoda](https://github.com/openkoda/openkoda)** [![GitHub_Stars](https://img.shields.io/github/stars/openkoda/openkoda?style=social&color=white)](https://github.com/openkoda/openkoda/stargazers)  
   Open-source policy administration system (PAS) for insurers, MGAs, and specialty insurers; covers underwriting, policy administration, claims, billing, and reporting with AI Product Builder.
 
-- **[Frappe Health](https://github.com/frappe/health)** [![GitHub stars](https://img.shields.io/github/stars/frappe/health?style=social&color=white)](https://github.com/frappe/health/stargazers)  
+- **[Frappe Health](https://github.com/frappe/health)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/health?style=social&color=white)](https://github.com/frappe/health/stargazers)  
   Open-source hospital and clinic information system built on Frappe/ERPNext covering patient appointments, clinical procedures, lab tests, and inpatient management.
 
-- **[Frappe Lending](https://github.com/frappe/lending)** [![GitHub stars](https://img.shields.io/github/stars/frappe/lending?style=social&color=white)](https://github.com/frappe/lending/stargazers)  
+- **[Frappe Lending](https://github.com/frappe/lending)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/lending?style=social&color=white)](https://github.com/frappe/lending/stargazers)  
   Open-source loan management system built on ERPNext/Frappe Framework; covers loan origination, disbursement, repayment, collateral tracking, co-lending, and automated accounting.
 
-- **[OpenFieldService](https://github.com/clawnify/OpenFieldService)** [![GitHub stars](https://img.shields.io/github/stars/clawnify/OpenFieldService?style=social&color=white)](https://github.com/clawnify/OpenFieldService/stargazers)  
+- **[OpenFieldService](https://github.com/clawnify/OpenFieldService)** [![GitHub_Stars](https://img.shields.io/github/stars/clawnify/OpenFieldService?style=social&color=white)](https://github.com/clawnify/OpenFieldService/stargazers)  
   Production-ready, TypeScript field service management for pest control, HVAC, plumbing, cleaning, and landscaping. Self-hosted with SQLite; positioned as an open-source ServiceTitan/Jobber alternative.
 
 ### 🛠️ Additional Strong Open-Source Options
